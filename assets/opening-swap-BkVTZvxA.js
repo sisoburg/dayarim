@@ -1,0 +1,1 @@
+import{Ac as e,Uf as t}from"./dist-68tAikUb.js";import{mr as n}from"./src-DZJVwCWv.js";function r(r,i,a){let o=e.getState();o.updateNode(r.id,i),o.dirtyNodes.add(r.id),r.parentId&&o.dirtyNodes.add(r.parentId),n(`sfx:item-rotate`);let s=e.getState().nodes[r.id];s&&!a.isOn(s,t.getState())&&a.set(s,!0)}export{r as t};

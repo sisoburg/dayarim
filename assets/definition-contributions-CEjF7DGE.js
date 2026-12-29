@@ -1,0 +1,1 @@
+function e(e,t){return{...e,...t,extensions:{...e.extensions,...t.extensions},capabilities:{...e.capabilities,...t.capabilities}}}export{e as t};

@@ -1,0 +1,1 @@
+import{nn as e}from"./dist-68tAikUb.js";import{a as t,n}from"./slot-paint-C5hVhPpg.js";var r=n({resolveRole:({hitObject:t})=>t?.userData?.slotId===`body`?e:null,applyPreview:t});export{r as t};

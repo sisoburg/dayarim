@@ -1,0 +1,1 @@
+var e=`#6366f1`,t=`#dc2626`;function n(n,r){return n?t:r?e:`#111827`}var r=`#4f46e5`;function i(n,i){return n?t:i?e:r}export{n as a,i,t as n,r,e as t};

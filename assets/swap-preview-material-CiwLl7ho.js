@@ -1,0 +1,1 @@
+import{kr as e}from"./dist-Dgt9nHi6.js";function t(t,n,r){let i=t.geometry,a=t.material,o=i.groups;return r&&(i.groups=r),t.material=n,()=>{r&&t.geometry===i&&i.groups===r&&(i.groups=o),t.material===n&&e(t,a)&&(t.material=a)}}export{t};

@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime-9C0vUP4u.js";import{t}from"./react-R9FzJkPZ.js";import{t as n}from"./shallow-D10MTZ8f.js";var r=e(t(),1);function i(e){let t=r.useRef(void 0);return r=>{let i=e(r);return n(t.current,i)?t.current:t.current=i}}export{i as t};

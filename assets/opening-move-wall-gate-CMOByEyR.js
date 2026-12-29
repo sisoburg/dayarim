@@ -1,0 +1,1 @@
+import{Ac as e,ts as t}from"./dist-68tAikUb.js";function n(t,n){let r=e.getState().nodes[t];if(!r||r.type!==`window`&&r.type!==`door`)return;let{isNew:i,isTransient:a,...o}=r.metadata;e.getState().updateNode(t,{...n,metadata:o})}var r=({eventWallId:e,eventWallHidden:t,ownWallIds:n})=>t&&!n.includes(e),i=e=>t.nodes.get(e)?.userData?.wallHidden===!0;export{r as n,n as r,i as t};

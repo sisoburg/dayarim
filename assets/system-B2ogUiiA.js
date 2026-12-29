@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Dq3jvCPo.js";import{C as t,E as n}from"./dist-Dgt9nHi6.js";var r=e(),i=()=>r.jsxs(r.Fragment,{children:[r.jsx(n,{}),r.jsx(t,{})]});export{i as default};

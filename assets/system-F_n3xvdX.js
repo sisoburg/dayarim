@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Dq3jvCPo.js";import{A as t,j as n}from"./dist-68tAikUb.js";import{S as r}from"./dist-Dgt9nHi6.js";import{u as i}from"./events-e51d7528.esm-C4cTg6ZW.js";var a=e();function o(){return i(({clock:e},n)=>{t(e.getElapsedTime()*1e3,n)},2),null}function s(){return a.jsxs(a.Fragment,{children:[a.jsx(o,{}),a.jsx(r,{}),a.jsx(n,{})]})}export{s as default};

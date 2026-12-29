@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Dq3jvCPo.js";import{Xt as t}from"./dist-Dgt9nHi6.js";import{t as n}from"./glazed-geometry-C1FDeOWa.js";var r=e();function i(){return r.jsx(t,{geometryAdapter:n})}export{i as default};

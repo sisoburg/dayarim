@@ -1,0 +1,1 @@
+import{gb as e,ob as t,sb as n}from"./dist-68tAikUb.js";import"./building-CjugpqG6.js";import"./wall-attach-target-D8opb4uO.js";function r(e,t,n){let r=t>0?n/t:1;return Math.min(Math.max(e*r,.5),Math.max(.5,n-.1))}function i(r,i,a,o=0,s=0,c=0){let l=n(r),u=t(r,l>1e-6?i/l:0),d=e(r)+c;return[u.point.x+u.normal.x*d,s+a+o,u.point.y+u.normal.y*d]}export{i as n,r as t};

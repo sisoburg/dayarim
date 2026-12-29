@@ -1,0 +1,1 @@
+import{dt as e,vt as t,yt as n}from"./dist-68tAikUb.js";var r=.08;function i(t,n,r){return e(t,n,r)}function a(e,i,a){let o=t(e,i.minX,i.minZ,i.maxX,i.maxZ),s=n({moving:o,candidates:a,threshold:r});return{dx:s.snap?.dx??0,dz:s.snap?.dz??0,guides:s.guides}}export{a as n,i as t};

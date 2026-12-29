@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Dq3jvCPo.js";import"./src-DZJVwCWv.js";import{P as t}from"./plugins-view-C6PQXzXD.js";import{t as n}from"./renderer-DckCpiWj.js";var r=e();function i({node:e}){let i=t(e=>e.room?.zoneId);return r.jsx(n,{node:e,focusedZoneId:i})}export{i as default};
